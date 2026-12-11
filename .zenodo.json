@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Hutter's Open Problem 5f (CPCUH): Growing-Horizon Posterior Convergence (arXiv:0907.0746v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of Section 5, Problem 5f (CPCUH) from Marcus Hutter, Open Problems in Universal Induction & Intelligence (arXiv:0907.0746v1, ARXC-30011): quantifying and proving posterior convergence rates for a dominating Bayesian mixture $\\xi \\ge w\\mu$ under a slowly growing lookahead horizon $h(t)$.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:0907.0746",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
