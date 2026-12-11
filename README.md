@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234798-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4798)
 [![Verify Lean 4](https://github.com/sntntHb/hutter-5f-growing-horizon-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/hutter-5f-growing-horizon-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076116.svg)](https://doi.org/10.5281/zenodo.25076116)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of **Section 5, Problem 5f (`CPCUH`)** from Marcus Hutter, *Open Problems in Universal Induction & Intelligence* (`arXiv:0907.0746v1`, `ARXC-30011`): quantifying and proving posterior convergence rates for a dominating Bayesian mixture $\xi \ge w\mu$ under a slowly growing lookahead horizon $h(t)$.
 
